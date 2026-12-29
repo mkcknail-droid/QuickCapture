@@ -22,7 +22,7 @@
         <a href="#features">核心功能</a>
         <a href="#guide">快捷操作</a>
         <a href="#faq">常见问题</a>
-        <a href="#download" class="nav-cta">免费下载</a>
+        <a href="#" id="navDownloadBtn" class="nav-cta">免费下载</a>
       </nav>
     </div>
   </header>
@@ -52,7 +52,7 @@
                 <polyline points="7 10 12 15 17 10"/>
                 <line x1="12" y1="15" x2="12" y2="3"/>
               </svg>
-              <span>下载 Windows 绿色版</span>
+              <span>下载 Windows 单文件版 (.exe)</span>
             </a>
             <a href="#" id="githubRepoBtn" class="btn btn-ghost" target="_blank" rel="noopener">
               GitHub 仓库
@@ -166,13 +166,13 @@
         <div class="steps-row">
           <div class="step-card">
             <div class="step-num">01</div>
-            <h4>下载并解压</h4>
-            <p>下载 <code>QuickCapture-v1.1.0-win64.zip</code>，解压到任意常用文件夹（如 <code>D:\Tools\QuickCapture</code>）。</p>
+            <h4>直接下载单文件</h4>
+            <p>下载 <code>QuickCapture-v1.1.0-win64.exe</code>，无需解压、无需安装依赖，放到任意文件夹即可。</p>
           </div>
           <div class="step-card">
             <div class="step-num">02</div>
-            <h4>运行并固定托盘</h4>
-            <p>双击 <code>QuickCapture.exe</code> 启动，可把右下角托盘图标拖出常显，右键菜单支持开启「开机自启动」。</p>
+            <h4>双击运行并固定托盘</h4>
+            <p>双击即可启动并常驻右下角托盘，可把托盘图标拖出常显，右键菜单支持开启「开机自启动」。</p>
           </div>
           <div class="step-card">
             <div class="step-num">03</div>
@@ -228,7 +228,7 @@
         <details class="faq-item">
           <summary>需要自己安装 Python 或 FFmpeg 吗？</summary>
           <p>
-            完全不需要。发布包已经内置了精简运行环境和 FFmpeg 编码器，下载解压后双击 <code>QuickCapture.exe</code> 即可使用。
+            完全不需要。单文件版已内置完整运行环境和 FFmpeg 编码器，下载后直接双击 <code>QuickCapture-v1.1.0-win64.exe</code> 即可使用。
           </p>
         </details>
       </div>
@@ -244,7 +244,7 @@
       <div class="footer-links">
         <span id="footerVersion">v1.1.0</span>
         <span>·</span>
-        <a href="#download">下载</a>
+        <a href="#" id="footerDownloadLink">下载</a>
         <span>·</span>
         <a href="#" id="footerGithubLink" target="_blank" rel="noopener">GitHub</a>
       </div>

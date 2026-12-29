@@ -25,7 +25,11 @@
     footerVer.textContent = `${version} (${cfg.releaseDate || ""})`.trim();
   }
 
-  const dlBtn = document.getElementById("primaryDownloadBtn");
+  const dlButtons = [
+    document.getElementById("primaryDownloadBtn"),
+    document.getElementById("navDownloadBtn"),
+    document.getElementById("footerDownloadLink"),
+  ];
   const ghBtn = document.getElementById("githubRepoBtn");
   const footerGh = document.getElementById("footerGithubLink");
   const toast = document.getElementById("toast");
@@ -38,15 +42,21 @@
     showToast._timer = setTimeout(() => toast.classList.remove("show"), 3600);
   }
 
-  if (dlBtn) {
-    dlBtn.href = downloadUrl;
-    dlBtn.addEventListener("click", function (e) {
+  dlButtons.forEach(function (btn) {
+    if (!btn) return;
+    btn.href = downloadUrl;
+    if (isConfigured) {
+      btn.setAttribute("download", asset);
+    }
+    btn.addEventListener("click", function (e) {
       if (!isConfigured) {
         e.preventDefault();
-        showToast("尚未配置 GitHub 仓库：请在 website/config.js 中填入你的 githubRepo");
+        showToast("尚未配置 GitHub 仓库：请在 config.js 中填入你的 githubRepo");
+      } else {
+        showToast(`正在开始下载 ${asset}…`);
       }
     });
-  }
+  });
 
   [ghBtn, footerGh].forEach(function (el) {
     if (!el) return;

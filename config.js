@@ -3,9 +3,9 @@ window.SITE_CONFIG = {
   appName: "QuickCapture",
   version: "v1.1.0",
   releaseDate: "2026-12-29",
-  fileSize: "77.0 MB",
+  fileSize: "76.7 MB",
   systemReq: "Windows 10 / 11 (64位)",
   // 例如: "zhangsan/QuickCapture"
   githubRepo: "mkcknail-droid/QuickCapture",
-  assetFileName: "QuickCapture-v1.1.0-win64.zip",
+  assetFileName: "QuickCapture-v1.1.0-win64.exe",
 };
